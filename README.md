@@ -23,7 +23,7 @@
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
-| 💰 **[Personal Expense Tracker](#)** | Modular expense management system built on **Layered Architecture** principles for clean separation of business logic and data layers. | Python, OOP, MySQL / File Handling |
+| 💰 **[Personal Expense Tracker](https://github.com/ankitgiri231020/FinTrack-Personal-Finance-Manager.git)** | Modular expense management system built on **Layered Architecture** principles for clean separation of business logic and data layers. | Python, OOP, MySQL / File Handling |
 | 🐛 **[Insect Bite Detector](#)** | Diagnostic utility tool designed to analyze insect bites and provide quick preliminary insights. | Python, Image Processing / ML Concepts |
 | 🛡️ **[NETRA](#)** | Real-time anti-phishing and malicious URL detection concept aimed at securing everyday web browsing. | Web Security, Python, JavaScript |
 
